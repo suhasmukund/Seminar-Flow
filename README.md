@@ -1,6 +1,3 @@
-# Seminar-Flow
-SeminarFlow is a smart college seminar block management system that uses custom Interval Trees for clash-free room booking, Segment Trees for occupancy monitoring, and Union of Intervals Trees for optimizing power and AC operating duration. Built using HTML, CSS, and JavaScript to demonstrate practical applications of advanced data structures.
-
 # SeminarFlow | College Seminar Block Management System
 
 SeminarFlow is a web-based seminar block management system that demonstrates practical applications of advanced interval-based data structures. It enables clash-free room reservations, estimates occupancy at any given time, and calculates the required operating duration of shared power and air conditioning facilities.
